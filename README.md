@@ -28,14 +28,12 @@ npm run build
 ```
 
 ## Publicación
-1. Importar este repositorio desde Vercel.
-2. Revisar el primer deployment antes de asociar el dominio.
-3. Agregar `diesaldano.com.ar` desde Project Settings → Domains y aplicar los registros DNS que Vercel indique.
-
-**Importante:** el primer deployment de un proyecto nuevo en Vercel puede apuntar a Production. Revisar el contenido antes de conectar el dominio público.
+1. Los cambios se validan primero en una Preview Deployment.
+2. Revisar visualmente el sitio y aprobar el contenido antes de integrar cambios a main.
+3. Asociar el dominio desde Project Settings → Domains y aplicar únicamente los registros DNS que Vercel indique.
 
 ## Antes de publicar
-- Reemplazar `CONTACT_EMAIL` en `app/page.tsx` por una dirección profesional confirmada.
+- Reemplazar CONTACT_EMAIL en app/page.tsx por una dirección profesional confirmada.
 - Confirmar texto, fechas, responsabilidades y stack de experiencia.
 - Agregar enlaces reales de LinkedIn y GitHub.
 - Revisar qué proyectos pueden publicarse sin revelar información confidencial de empleadores o clientes.
@@ -46,7 +44,7 @@ npm run build
 - El agente debe explicar alcance, archivos y riesgos antes de modificar.
 - CI debe pasar: lint, typecheck y build.
 - Se abre Pull Request con resumen, pruebas y capturas cuando aplique.
-- El fundador revisa y aprueba el merge a `main`.
-- `main` es la única rama autorizada para producción.
+- El fundador revisa y aprueba el merge a main.
+- main es la única rama autorizada para producción.
 
 Los agentes no deben publicar directamente a producción, cambiar DNS, leer secretos o modificar configuración de billing.
