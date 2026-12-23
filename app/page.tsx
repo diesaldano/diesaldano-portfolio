@@ -42,7 +42,7 @@ export default function Home() {
       <nav className="nav shell">
         <a className="wordmark" href="#top">DS<span>®</span></a>
         <div className="nav-links">
-          <a href="#about">Perfil</a>
+          <a href="/perfil">Perfil</a>
           <a href="#work">Experiencia</a>
           <a href="#capabilities">Qué hago</a>
           <a className="nav-contact" href="#contact">Contacto ↗</a>
