@@ -83,8 +83,8 @@ const education = [
 ];
 
 const email = "diesaldano@gmail.com";
-const github = "https://github.com/diesaldano";
-const linkedin = "https://www.linkedin.com/in/diesaldano/";
+const github = "https://github.com/Diesaldano";
+const linkedin = "https://www.linkedin.com/diesaldano";
 
 export default function Home() {
   return (
