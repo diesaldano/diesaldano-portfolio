@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const experience = [
   {
     period: "2025 — ACTUALIDAD",
@@ -66,10 +68,9 @@ export default function Profile() {
   return (
     <main>
       <nav className="nav shell" aria-label="Navegación principal">
-        <a className="wordmark" href="/" aria-label="Diego Saldaño, inicio">DS<span>®</span></a>
+        <Link className="wordmark" href="/" aria-label="Diego Saldaño, inicio">DS<span>®</span></Link>
         <div className="nav-links">
-          <a href="/">Inicio</a>
-          <a href="#about">Perfil</a>
+          <Link href="/">Inicio</Link>
           <a href="#work">Experiencia</a>
           <a className="nav-contact" href="#contact">Contacto ↗</a>
         </div>
