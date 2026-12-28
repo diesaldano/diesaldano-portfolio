@@ -84,7 +84,7 @@ const education = [
 
 const email = "diesaldano@gmail.com";
 const github = "https://github.com/Diesaldano";
-const linkedin = "https://www.linkedin.com/diesaldano";
+const linkedin = "https://www.linkedin.com/in/diego-saldano";
 
 export default function Home() {
   return (
@@ -98,7 +98,7 @@ export default function Home() {
             <a href="#work">Experiencia</a>
             <a href="#capabilities">Qué hago</a>
             <a href="#education">Formación</a>
-            <a className="nav-contact" href="#contact">Contacto ↗</a>
+            <a className="nav-contact" href="#contact">Contacto</a>
           </div>
         </nav>
 
