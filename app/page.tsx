@@ -49,7 +49,7 @@ export default function Home() {
         <div className="eyebrow"><span className="status-dot" /> FORWARD DEPLOYED ENGINEERING · ARGENTINA</div>
         <div className="hero-grid">
           <div>
-            <p className="kicker">ENGINEERING · AI · PRODUCT</p>
+            <p className="kicker">FORWARD DEPLOYED ENGINEERING · AI · SOFTWARE ENGINEERING</p>
             <h1>Diseño e implemento<br /><em>soluciones</em> para<br />problemas reales.</h1>
             <p className="hero-copy">
               Soy Diego Saldaño. Combino ingeniería de software, inteligencia
@@ -151,7 +151,7 @@ export default function Home() {
         </div>
         <div className="footer-bottom">
           <span>© 2026 DIEGO SALDAÑO</span>
-          <span>FORWARD DEPLOYED ENGINEERING · AI · PRODUCT</span>
+          <span>FORWARD DEPLOYED ENGINEERING · AI · SOFTWARE ENGINEERING</span>
           <a href="#top">VOLVER ARRIBA ↑</a>
         </div>
       </footer>
