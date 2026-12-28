@@ -116,7 +116,7 @@ export default function Profile() {
         <div className="eyebrow"><span className="status-dot" /> PERFIL PROFESIONAL · ARGENTINA</div>
         <div className="profile-hero">
           <div className="profile-copy">
-            <p className="kicker">FORWARD DEPLOYED ENGINEERING · SOFTWARE · AI</p>
+            <p className="kicker">FORWARD DEPLOYED ENGINEERING · AI · SOFTWARE ENGINEERING</p>
             <h1>Hola, soy<br /><em>Diego Saldaño.</em></h1>
             <p className="hero-copy">
               Trabajo en tecnología desde 2015. Desarrollo software y acompaño la
@@ -196,7 +196,7 @@ export default function Profile() {
         </div>
         <div className="footer-bottom">
           <span>© 2026 DIEGO SALDAÑO</span>
-          <span>DESARROLLO DE SOFTWARE DESDE 2015</span>
+          <span>FORWARD DEPLOYED ENGINEERING · AI · SOFTWARE ENGINEERING</span>
           <a href="#top">VOLVER ARRIBA ↑</a>
         </div>
       </footer>
