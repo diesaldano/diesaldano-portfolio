@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://diesaldano.com.ar"),
+  metadataBase: new URL("https://diesaldano-portfolio.vercel.app"),
   title: {
     default: "Diego Saldaño — Software Engineer · AI · Product",
     template: "%s — Diego Saldaño"
