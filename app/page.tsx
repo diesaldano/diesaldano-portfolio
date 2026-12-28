@@ -21,12 +21,52 @@ const capabilities = [
 
 const experience = [
   {
-    period: "2025 — actualidad",
+    period: "ENE 2025 — ACTUALIDAD",
     role: "Senior Software Developer",
     company: "Santander Tecnología Argentina",
     description:
-      "Desarrollo y evolución de aplicaciones internas vinculadas a procesos críticos, prevención de fraude y cumplimiento normativo.",
-    tags: ["React", "Next.js", "Python", "Oracle SQL", "OpenShift", "Docker"]
+      "Desarrollo y evolución de aplicaciones internas críticas para prevención de fraude y cumplimiento normativo. Participación en la modernización de tres aplicaciones de gestión de alertas, compliance y prevención de lavado de activos, migrando interfaces de Angular a React. También trabajo en mantenimiento, consultas y tareas sobre bases de datos.",
+    tags: ["React", "Next.js", "Angular", "TypeScript", "Python", "Oracle SQL", "OpenShift", "Docker", "GitHub Actions", "Jest", "Xray"]
+  },
+  {
+    period: "JUL 2022 — MAY 2024",
+    role: "Full Stack Developer",
+    company: "Exolgan S.A.",
+    description:
+      "Desarrollo de soluciones para operaciones logísticas y portuarias, incluyendo sistemas de turnos y administración de usuarios. Trabajo con arquitecturas basadas en microservicios y microfrontends.",
+    tags: ["Node.js", "NestJS", "TypeScript", "Vue 2/3", "Python", "SQL Server", "MongoDB", "OpenShift"]
+  },
+  {
+    period: "MAY 2021 — MAR 2022",
+    role: "Full Stack Developer",
+    company: "Forian LLC",
+    description:
+      "Desarrollo full stack para una plataforma del sector healthcare orientada a la gestión de dispensarios y farmacias.",
+    tags: ["JavaScript", "TypeScript", "Vue.js", "Vuetify", "Vuex", "Node.js", "SQL"]
+  },
+  {
+    period: "AGO 2019 — MAY 2021",
+    role: "Full Stack Developer",
+    company: "Newcom LCS",
+    description:
+      "Desarrollo de interfaces y aplicaciones para proyectos de tecnología y telecomunicaciones, incluyendo soluciones para Prisma Medios de Pago. Participación en rediseños de UX, visualización de datos y desarrollo de servicios.",
+    tags: ["React", "Vue.js", "TypeScript", "JavaScript", "Chart.js", "Vuetify", "Express", "Node.js", "SQL", "GitLab"]
+  },
+  {
+    period: "JUN 2018 — ABR 2019",
+    role: "Freelance Web Developer",
+    company: "Solution Box LLC",
+    description:
+      "Desarrollo web freelance y colaboración en proyectos digitales para clientes y necesidades comerciales.",
+    tags: ["Desarrollo web", "Frontend"]
+  },
+  {
+    period: "DIC 2015 — MAY 2018",
+    role: "Desarrollador Web",
+    company: "Solution Box SRL",
+    description:
+      "Desarrollo y mantenimiento de interfaces web, catálogos digitales, campañas de email, landing pages, sitios corporativos y tiendas de comercio electrónico para marcas de tecnología.",
+    tags: ["HTML", "CSS", "JavaScript", "E-commerce", "Email marketing", "Landing pages"]
   }
 ];
 
@@ -39,8 +79,8 @@ const principles = [
 export default function Home() {
   return (
     <main>
-      <nav className="nav shell">
-        <a className="wordmark" href="#top">DS<span>®</span></a>
+      <nav className="nav shell" aria-label="Navegación principal">
+        <a className="wordmark" href="#top" aria-label="Diego Saldaño, inicio">DS<span>®</span></a>
         <div className="nav-links">
           <a href="#about">Perfil</a>
           <a href="#work">Experiencia</a>
@@ -56,9 +96,10 @@ export default function Home() {
             <p className="kicker">SOFTWARE ENGINEER · AI · PRODUCT</p>
             <h1>Diseño y construyo<br /><em>soluciones</em> para<br />problemas reales.</h1>
             <p className="hero-copy">
-              Soy Diego Saldaño. Trabajo en ingeniería de software y sistemas
-              empresariales. Me interesa conectar tecnología, producto e
-              inteligencia artificial para llevar ideas a implementaciones útiles.
+              Soy Diego Saldaño. Desde 2015 trabajo en tecnología, desarrollando
+              productos digitales y sistemas empresariales. Me interesa conectar
+              ingeniería, producto e inteligencia artificial para llevar ideas a
+              implementaciones útiles.
             </p>
             <div className="hero-actions">
               <a className="button button-dark" href="#work">Ver trayectoria <span>↘</span></a>
@@ -79,7 +120,7 @@ export default function Home() {
           </aside>
         </div>
         <div className="hero-bottom">
-          <span>ARGENTINA · DISPONIBLE PARA PROYECTOS SELECCIONADOS</span>
+          <span>ARGENTINA · SOFTWARE DEVELOPMENT SINCE 2015</span>
           <span>SCROLL TO EXPLORE ↓</span>
         </div>
       </section>
@@ -89,16 +130,21 @@ export default function Home() {
         <div className="intro-content">
           <h2>Ingeniería con mirada de producto.</h2>
           <p>
-            Mi experiencia combina desarrollo de aplicaciones, modernización
-            tecnológica y trabajo sobre plataformas internas de negocio. Me
-            interesa especialmente la intersección entre software, automatización
-            e inteligencia artificial: entender el contexto, diseñar una solución
-            y llevarla a producción con calidad y seguimiento.
+            Mi recorrido combina desarrollo frontend y backend, aplicaciones
+            empresariales, modernización tecnológica y plataformas internas de
+            negocio. Trabajé en industrias como tecnología, telecomunicaciones,
+            logística, healthcare y servicios financieros. Me interesa entender
+            el contexto de cada problema, diseñar soluciones sostenibles y
+            acompañar su implementación.
           </p>
           <div className="fact-row">
-            <div><strong>01</strong><span>Software engineering</span></div>
-            <div><strong>02</strong><span>Enterprise applications</span></div>
-            <div><strong>03</strong><span>AI & automation</span></div>
+            <div><strong>2015</strong><span>Inicio en tecnología</span></div>
+            <div><strong>Full Stack</strong><span>Experiencia de desarrollo</span></div>
+            <div><strong>AI & automation</strong><span>Interés de especialización</span></div>
+          </div>
+          <div className="profile-links" aria-label="Perfiles profesionales">
+            <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/diesaldano" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           </div>
         </div>
       </section>
@@ -107,22 +153,24 @@ export default function Home() {
         <div className="shell">
           <div className="section-label"><span>02</span> / EXPERIENCIA</div>
           <div className="section-heading">
-            <h2>Experiencia<br /><em>en contexto.</em></h2>
-            <p>Construir software también es comprender el entorno donde va a funcionar.</p>
+            <h2>Una trayectoria<br /><em>en evolución.</em></h2>
+            <p>Más de una década construyendo soluciones digitales en distintos equipos e industrias.</p>
           </div>
-          {experience.map((item) => (
-            <article className="experience-card" key={item.company}>
-              <div className="experience-period">{item.period}</div>
-              <div className="experience-main">
-                <p className="company">{item.company}</p>
-                <h3>{item.role}</h3>
-                <p className="experience-description">{item.description}</p>
-                <div className="tags">{item.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
-              </div>
-              <span className="experience-arrow">↗</span>
-            </article>
-          ))}
-          <p className="editorial-note">Más proyectos y casos de estudio se incorporarán a medida que puedan publicarse y documentarse.</p>
+          <div className="experience-list">
+            {experience.map((item) => (
+              <article className="experience-card" key={item.company + item.period}>
+                <div className="experience-period">{item.period}</div>
+                <div className="experience-main">
+                  <p className="company">{item.company}</p>
+                  <h3>{item.role}</h3>
+                  <p className="experience-description">{item.description}</p>
+                  <div className="tags">{item.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
+                </div>
+                <span className="experience-arrow" aria-hidden="true">↗</span>
+              </article>
+            ))}
+          </div>
+          <p className="editorial-note">La experiencia se presenta en forma cronológica; los casos de estudio y proyectos públicos se incorporarán por separado.</p>
         </div>
       </section>
 
@@ -138,7 +186,7 @@ export default function Home() {
               <span className="capability-number">{item.number}</span>
               <h3>{item.title}</h3>
               <p>{item.detail}</p>
-              <span className="capability-plus">↗</span>
+              <span className="capability-plus" aria-hidden="true">↗</span>
             </article>
           ))}
         </div>
@@ -164,7 +212,11 @@ export default function Home() {
         <div className="section-label"><span>05</span> / CONTACTO</div>
         <h2>Hablemos de lo<br /><em>que sigue.</em></h2>
         <p>Abierto a conversaciones sobre ingeniería, producto, IA y colaboración.</p>
-        <a className="footer-link" href="mailto:CONTACT_EMAIL">CONTACT_EMAIL ↗</a>
+        <a className="footer-link" href="mailto:diesaldano@gmail.com">DIESALDANO@GMAIL.COM ↗</a>
+        <div className="footer-social">
+          <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+          <a href="https://www.linkedin.com/in/diesaldano" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+        </div>
         <div className="footer-bottom">
           <span>© 2026 DIEGO SALDAÑO</span>
           <span>DISEÑADO CON CRITERIO. CONSTRUIDO CON CÓDIGO.</span>
