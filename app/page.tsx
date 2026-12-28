@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const capabilities = [
   {
     number: "01",
@@ -38,8 +40,7 @@ export default function Home() {
         <a className="wordmark" href="#top" aria-label="Diego Saldaño, inicio">DS<span>®</span></a>
         <div className="nav-links">
           <a href="#approach">Qué hago</a>
-          <a href="#principles">Enfoque</a>
-          <a href="/perfil">About / Experience</a>
+          <Link href="/perfil">About / Experience</Link>
           <a className="nav-contact" href="#contact">Contacto ↗</a>
         </div>
       </nav>
@@ -97,7 +98,7 @@ export default function Home() {
             <div><strong>Deploy</strong><span>Integrar y evolucionar</span></div>
           </div>
           <div className="profile-links">
-            <a href="/perfil">Conocer mi experiencia ↗</a>
+            <Link href="/perfil">Conocer mi experiencia ↗</Link>
             <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             <a href="https://www.linkedin.com/in/diesaldano" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           </div>
@@ -146,7 +147,7 @@ export default function Home() {
         <div className="footer-social">
           <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
           <a href="https://www.linkedin.com/in/diesaldano" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
-          <a href="/perfil">ABOUT / EXPERIENCE ↗</a>
+          <Link href="/perfil">ABOUT / EXPERIENCE ↗</Link>
         </div>
         <div className="footer-bottom">
           <span>© 2026 DIEGO SALDAÑO</span>
