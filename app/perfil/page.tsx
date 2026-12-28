@@ -1,4 +1,40 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+const siteUrl = "https://diesaldano-portfolio.vercel.app";
+
+export const metadata: Metadata = {
+  title: "Perfil profesional | Software Engineer & FDE",
+  description:
+    "Conocé la trayectoria de Diego Saldaño: más de 10 años en tecnología, desarrollo de software, sistemas empresariales, integración, producto e inteligencia artificial.",
+  alternates: {
+    canonical: "/perfil"
+  },
+  openGraph: {
+    type: "profile",
+    url: `${siteUrl}/perfil`,
+    title: "Diego Saldaño | Perfil profesional y experiencia",
+    description:
+      "Trayectoria profesional desde 2015 en desarrollo de software, tecnología empresarial, logística, healthcare y servicios financieros.",
+    siteName: "Diego Saldaño",
+    locale: "es_AR",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Diego Saldaño — perfil profesional"
+      }
+    ]
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Diego Saldaño | Perfil profesional",
+    description:
+      "Más de 10 años en tecnología: desarrollo de software, sistemas empresariales e integración.",
+    images: ["/opengraph-image"]
+  }
+};
 
 const experience = [
   {
@@ -80,7 +116,7 @@ export default function Profile() {
         <div className="eyebrow"><span className="status-dot" /> PERFIL PROFESIONAL · ARGENTINA</div>
         <div className="profile-hero">
           <div className="profile-copy">
-            <p className="kicker">SOFTWARE ENGINEER · FULL STACK</p>
+            <p className="kicker">FORWARD DEPLOYED ENGINEERING · SOFTWARE · AI</p>
             <h1>Hola, soy<br /><em>Diego Saldaño.</em></h1>
             <p className="hero-copy">
               Trabajo en tecnología desde 2015. Desarrollo software y acompaño la
