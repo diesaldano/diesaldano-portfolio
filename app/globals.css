@@ -104,8 +104,7 @@ h1 em, h2 em { font-family: var(--serif); font-weight: 500; }
 @media (max-width: 760px) {
   .shell { width: min(100% - 38px, 560px); }
   .nav { height: 70px; }
-  .nav-links { gap: 15px; font-size: 10px; }
-  .nav-links a:nth-child(2), .nav-links a:nth-child(3) { display: none; }
+  .nav-links { gap: 12px; font-size: 9px; }
   .hero { padding-top: 54px; }
   .hero-grid { grid-template-columns: 1fr; gap: 42px; padding: 48px 0; }
   h1 { font-size: clamp(52px, 13vw, 76px); }
