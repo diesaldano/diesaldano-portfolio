@@ -87,8 +87,8 @@ export default function Home() {
               de producto y nuevas herramientas.
             </p>
             <div className="profile-socials" aria-label="Enlaces de contacto">
-              <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><SocialIcon name="github" /><span>GitHub</span></a>
-              <a href="https://www.linkedin.com/in/diesaldano" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><SocialIcon name="linkedin" /><span>LinkedIn</span></a>
+              <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer" aria-label="GitHub personal"><SocialIcon name="github" /><span>GitHub personal</span></a>
+              <a href="https://ar.linkedin.com/in/diesaldano/en" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><SocialIcon name="linkedin" /><span>LinkedIn</span></a>
               <a href="mailto:diesaldano@gmail.com" aria-label="Enviar email"><SocialIcon name="mail" /><span>Email</span></a>
               <a href="#work" aria-label="Ver experiencia"><SocialIcon name="arrow" /><span>Trayectoria</span></a>
             </div>
@@ -153,8 +153,8 @@ export default function Home() {
         <p>Abierto a conversaciones sobre desarrollo de software, producto y tecnología.</p>
         <a className="footer-link" href="mailto:diesaldano@gmail.com">DIESALDANO@GMAIL.COM ↗</a>
         <div className="footer-social">
-          <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
-          <a href="https://www.linkedin.com/in/diesaldano" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+          <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer">GITHUB PERSONAL ↗</a>
+          <a href="https://ar.linkedin.com/in/diesaldano/en" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
         </div>
         <div className="footer-bottom">
           <span>© 2026 DIEGO SALDAÑO</span>
