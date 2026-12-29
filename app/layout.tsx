@@ -15,7 +15,7 @@ const personSchema = {
   description:
     "Software engineer enfocado en Forward Deployed Engineering, inteligencia artificial, integración de sistemas y desarrollo de producto. Experiencia en tecnología desde 2015.",
   sameAs: [
-    "https://www.linkedin.com/in/diesaldano",
+    "https://www.linkedin.com/in/diesaldano/",
     "https://github.com/Diesaldano"
   ],
   knowsAbout: [
