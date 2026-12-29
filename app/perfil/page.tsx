@@ -6,7 +6,7 @@ const siteUrl = "https://diesaldano-portfolio.vercel.app";
 export const metadata: Metadata = {
   title: "Perfil profesional | Software Engineer & FDE",
   description:
-    "Conocé la trayectoria de Diego Saldaño: más de 10 años en tecnología, desarrollo de software, sistemas empresariales, integración, producto e inteligencia artificial.",
+    "Conocé la trayectoria de Diego Saldaño: más de 11 años en tecnología, desarrollo de software, sistemas empresariales, integración, producto e inteligencia artificial.",
   alternates: {
     canonical: "/perfil"
   },
@@ -38,15 +38,15 @@ export const metadata: Metadata = {
 
 const experience = [
   {
-    period: "2025 — ACTUALIDAD",
-    role: "Senior Software Developer",
+    period: "ENE 2025 — ACTUALIDAD",
+    role: "Desarrollador de Software Senior",
     company: "Santander Tecnología Argentina",
     description:
-      "Modernización de tres aplicaciones internas de gestión de alertas, compliance y prevención de lavado de activos, con migraciones de Angular a React. Desarrollo y mantenimiento de sistemas críticos vinculados a fraude y cumplimiento normativo.",
-    tags: ["React", "Next.js", "TypeScript", "Python", "Oracle SQL", "OpenShift", "Docker", "Jest", "Xray"]
+      "Modernización de tres aplicaciones internas principales mediante migraciones de Angular hacia React y Next.js. Desarrollo y mantenimiento de soluciones para prevención de lavado de activos, cumplimiento regulatorio, prevención de fraude y gestión de alertas. Participación en seguimiento y remediación de vulnerabilidades (CVE) con herramientas internas y mejoras de datos mediante SQL.",
+    tags: ["React", "Next.js", "Angular", "TypeScript", "JavaScript", "Python", "Oracle SQL", "OpenShift", "Docker", "Debian", "GitHub Actions", "GitLab", "Jest", "Xray"]
   },
   {
-    period: "2022 — 2024",
+    period: "JUL 2022 — MAY 2024",
     role: "Full Stack Developer",
     company: "Exolgan S.A.",
     description:
@@ -54,7 +54,7 @@ const experience = [
     tags: ["Node.js", "NestJS", "TypeScript", "Vue", "Python", "SQL Server", "MongoDB"]
   },
   {
-    period: "2021 — 2022",
+    period: "MAY 2021 — MAR 2022",
     role: "Full Stack Developer",
     company: "Forian LLC",
     description:
@@ -62,23 +62,23 @@ const experience = [
     tags: ["JavaScript", "TypeScript", "Vue.js", "Vuetify", "Node.js", "SQL"]
   },
   {
-    period: "2019 — 2021",
+    period: "AGO 2019 — MAY 2021",
     role: "Full Stack Developer",
     company: "Newcom LCS",
     description:
-      "Desarrollo de interfaces y aplicaciones para tecnología y telecomunicaciones, incluyendo proyectos para Prisma Medios de Pago. Participación en rediseños de UX y visualización de datos.",
+      "Diseño, desarrollo y mejora de productos de software e interfaces para operaciones de negocio vinculadas a medios de pago, incluyendo proyectos para Prisma Medios de Pago. Rediseño de interfaces con una mejora reportada del 60 % en la experiencia de usuario y desarrollo de visualizaciones de datos para reportes de gestión.",
     tags: ["React", "Vue.js", "TypeScript", "Chart.js", "Node.js", "SQL", "GitLab"]
   },
   {
-    period: "2018 — 2019",
+    period: "JUN 2018 — ABR 2019",
     role: "Freelance Web Developer",
     company: "Solution Box LLC",
     description:
-      "Desarrollo web freelance y colaboración en proyectos digitales para necesidades comerciales.",
+      "Continuidad de la colaboración con Solution Box luego de la etapa de relación laboral, realizando trabajos de desarrollo web para clientes y proyectos digitales bajo modalidad freelance independiente.",
     tags: ["Desarrollo web", "Frontend"]
   },
   {
-    period: "2015 — 2018",
+    period: "DIC 2015 — MAY 2018",
     role: "Desarrollador Web",
     company: "Solution Box SRL",
     description:
@@ -154,7 +154,7 @@ export default function Profile() {
             negocio y traducir esa complejidad en software claro, mantenible y útil.
           </p>
           <div className="fact-row">
-            <div><strong>10+ años</strong><span>En tecnología</span></div>
+            <div><strong>11+ años</strong><span>En tecnología</span></div>
             <div><strong>Full Stack</strong><span>Frontend y backend</span></div>
             <div><strong>Producto</strong><span>Mirada integral</span></div>
           </div>
