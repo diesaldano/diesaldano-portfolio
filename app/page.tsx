@@ -1,66 +1,37 @@
-const experience = [
+import Link from "next/link";
+
+const capabilities = [
   {
-    period: "2025 — ACTUALIDAD",
-    role: "Senior Software Developer",
-    company: "Santander Tecnología Argentina",
-    description:
-      "Modernización de tres aplicaciones internas de gestión de alertas, compliance y prevención de lavado de activos, con migraciones de Angular a React. Desarrollo y mantenimiento de sistemas críticos vinculados a fraude y cumplimiento normativo.",
-    tags: ["React", "Next.js", "TypeScript", "Python", "Oracle SQL", "OpenShift", "Docker", "Jest", "Xray"]
+    number: "01",
+    title: "Forward Deployed Engineering",
+    detail:
+      "Trabajo cerca del negocio y de los equipos para entender el problema, diseñar la solución e implementarla donde realmente se necesita."
   },
   {
-    period: "2022 — 2024",
-    role: "Full Stack Developer",
-    company: "Exolgan S.A.",
-    description:
-      "Soluciones para operaciones logísticas y portuarias: sistemas de turnos, administración de usuarios y aplicaciones basadas en microservicios y microfrontends.",
-    tags: ["Node.js", "NestJS", "TypeScript", "Vue", "Python", "SQL Server", "MongoDB"]
+    number: "02",
+    title: "AI & automation",
+    detail:
+      "Agentes, automatizaciones e inteligencia artificial integrados a procesos reales, con foco en utilidad, control y adopción."
   },
   {
-    period: "2021 — 2022",
-    role: "Full Stack Developer",
-    company: "Forian LLC",
-    description:
-      "Desarrollo full stack para una plataforma del sector healthcare orientada a la gestión de dispensarios y farmacias.",
-    tags: ["JavaScript", "TypeScript", "Vue.js", "Vuetify", "Node.js", "SQL"]
+    number: "03",
+    title: "Software & systems integration",
+    detail:
+      "Aplicaciones, APIs, modernización e integración de sistemas existentes para conectar herramientas, datos y operaciones."
   },
   {
-    period: "2019 — 2021",
-    role: "Full Stack Developer",
-    company: "Newcom LCS",
-    description:
-      "Desarrollo de interfaces y aplicaciones para tecnología y telecomunicaciones, incluyendo proyectos para Prisma Medios de Pago. Participación en rediseños de UX y visualización de datos.",
-    tags: ["React", "Vue.js", "TypeScript", "Chart.js", "Node.js", "SQL", "GitLab"]
-  },
-  {
-    period: "2018 — 2019",
-    role: "Freelance Web Developer",
-    company: "Solution Box LLC",
-    description:
-      "Desarrollo web freelance y colaboración en proyectos digitales para necesidades comerciales.",
-    tags: ["Desarrollo web", "Frontend"]
-  },
-  {
-    period: "2015 — 2018",
-    role: "Desarrollador Web",
-    company: "Solution Box SRL",
-    description:
-      "Desarrollo de interfaces, catálogos digitales, campañas de email, landing pages, sitios corporativos y tiendas online para marcas de tecnología.",
-    tags: ["HTML", "CSS", "JavaScript", "E-commerce"]
+    number: "04",
+    title: "Product engineering",
+    detail:
+      "De la exploración al despliegue: convertir necesidades ambiguas en productos y soluciones mantenibles que puedan evolucionar."
   }
 ];
 
-function SocialIcon({ name }: { name: "github" | "linkedin" | "mail" | "arrow" }) {
-  if (name === "github") {
-    return <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.2-.4-3.8 1.4a13 13 0 0 0-6.9 0C5.4 1.1 4.2 1.5 4.2 1.5a4.8 4.8 0 0 0-.1 3.6 5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.1 6.4 6.1 6.7a3.4 3.4 0 0 0-.9 2.7V22" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>;
-  }
-  if (name === "linkedin") {
-    return <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8v11M5 5.2v.1M10 19v-6.2c0-2 1.2-3.2 3-3.2s3 1.2 3 3.2V19m0-6.2c0-2 1.2-3.2 3-3.2s3 1.2 3 3.2V19" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"/></svg>;
-  }
-  if (name === "mail") {
-    return <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="1.5"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round"/></svg>;
-  }
-  return <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>;
-}
+const principles = [
+  ["01", "Primero el problema", "La tecnología es una herramienta. El resultado operativo es el objetivo."],
+  ["02", "Integración real", "Las soluciones tienen que convivir con los sistemas, equipos y restricciones existentes."],
+  ["03", "IA con criterio", "AI-first no significa AI-only: cada herramienta se elige por el valor que aporta."]
+];
 
 export default function Home() {
   return (
@@ -68,79 +39,100 @@ export default function Home() {
       <nav className="nav shell" aria-label="Navegación principal">
         <a className="wordmark" href="#top" aria-label="Diego Saldaño, inicio">DS<span>®</span></a>
         <div className="nav-links">
-          <a href="#about">Perfil</a>
-          <a href="#work">Experiencia</a>
+          <a href="#approach">Qué hago</a>
+          <Link href="/perfil">About / Experience</Link>
           <a className="nav-contact" href="#contact">Contacto ↗</a>
         </div>
       </nav>
 
       <section className="hero shell" id="top">
-        <div className="eyebrow"><span className="status-dot" /> PERFIL PROFESIONAL · ARGENTINA</div>
-        <div className="profile-hero">
-          <div className="profile-copy">
-            <p className="kicker">SOFTWARE ENGINEER · FULL STACK</p>
-            <h1>Hola, soy<br /><em>Diego Saldaño.</em></h1>
+        <div className="eyebrow"><span className="status-dot" /> FORWARD DEPLOYED ENGINEERING · ARGENTINA</div>
+        <div className="hero-grid">
+          <div>
+            <p className="kicker">FORWARD DEPLOYED ENGINEERING · AI · SOFTWARE ENGINEERING</p>
+            <h1>Diseño e implemento<br /><em>soluciones</em> para<br />problemas reales.</h1>
             <p className="hero-copy">
-              Trabajo en tecnología desde 2015. Desarrollo software y acompaño la
-              evolución de productos y sistemas en equipos de distintas industrias.
-              Me interesa resolver problemas reales combinando ingeniería, mirada
-              de producto y nuevas herramientas.
+              Soy Diego Saldaño. Combino ingeniería de software, inteligencia
+              artificial y mirada de producto para llevar desafíos del negocio
+              a soluciones concretas: desde la primera exploración hasta la
+              integración y puesta en producción.
             </p>
-            <div className="profile-socials" aria-label="Enlaces de contacto">
-              <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer" aria-label="GitHub personal"><SocialIcon name="github" /><span>GitHub personal</span></a>
-              <a href="https://ar.linkedin.com/in/diesaldano/en" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><SocialIcon name="linkedin" /><span>LinkedIn</span></a>
-              <a href="mailto:diesaldano@gmail.com" aria-label="Enviar email"><SocialIcon name="mail" /><span>Email</span></a>
-              <a href="#work" aria-label="Ver experiencia"><SocialIcon name="arrow" /><span>Trayectoria</span></a>
+            <div className="hero-actions">
+              <a className="button button-dark" href="#approach">Qué puedo hacer <span>↘</span></a>
+              <a className="text-link" href="#contact">Conversemos ↗</a>
             </div>
           </div>
-          <aside className="profile-portrait" aria-label="Retrato de Diego Saldaño">
-            <div className="portrait-monogram">DS</div>
-            <span>BUENOS AIRES / ARGENTINA</span>
+          <aside className="hero-aside">
+            <div className="aside-index">DS / FDE</div>
+            <div className="orbit" aria-hidden="true">
+              <div className="orbit-ring ring-one" />
+              <div className="orbit-ring ring-two" />
+              <div className="orbit-core">DS</div>
+              <span className="orbit-label label-a">ENGINEERING</span>
+              <span className="orbit-label label-b">AI SYSTEMS</span>
+              <span className="orbit-label label-c">PRODUCT</span>
+            </div>
+            <p className="aside-note">Entender el contexto.<br />Construir con criterio.<br />Implementar en operación.</p>
           </aside>
         </div>
         <div className="hero-bottom">
-          <span>DESARROLLO DE SOFTWARE · DESDE 2015</span>
-          <a href="#work">RECORRIDO PROFESIONAL ↓</a>
+          <span>AI-FIRST · NOT AI-ONLY</span>
+          <span>FROM BUSINESS PROBLEM TO WORKING SOLUTION ↓</span>
         </div>
       </section>
 
-      <section className="intro section shell" id="about">
-        <div className="section-label"><span>01</span> / PERFIL</div>
+      <section className="intro section shell" id="approach">
+        <div className="section-label"><span>01</span> / FORWARD DEPLOYED APPROACH</div>
         <div className="intro-content">
-          <h2>Una carrera construida<br />resolviendo problemas.</h2>
+          <h2>La tecnología tiene valor cuando resuelve algo concreto.</h2>
           <p>
-            Mi recorrido pasa por tecnología, telecomunicaciones, logística,
-            healthcare y servicios financieros. Trabajé tanto en desarrollo de
-            producto como en aplicaciones empresariales, integraciones y
-            modernización de sistemas. Me gusta entender cómo funciona cada
-            negocio y traducir esa complejidad en software claro, mantenible y útil.
+            No se trata solamente de escribir código ni de sumar herramientas de IA.
+            Se trata de trabajar cerca del problema: entender cómo opera un negocio,
+            identificar oportunidades, diseñar una respuesta técnica y llevarla a
+            producción junto con las personas que la van a usar. Ingeniería,
+            integración y ejecución en el contexto real.
           </p>
           <div className="fact-row">
-            <div><strong>10+ años</strong><span>En tecnología</span></div>
-            <div><strong>Full Stack</strong><span>Frontend y backend</span></div>
-            <div><strong>Producto</strong><span>Mirada integral</span></div>
+            <div><strong>Discover</strong><span>Entender el problema</span></div>
+            <div><strong>Build</strong><span>Diseñar e implementar</span></div>
+            <div><strong>Deploy</strong><span>Integrar y evolucionar</span></div>
+          </div>
+          <div className="profile-links">
+            <Link href="/perfil">Conocer mi experiencia ↗</Link>
+            <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/diesaldano/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           </div>
         </div>
       </section>
 
-      <section className="work-section section" id="work">
+      <section className="section shell" id="capabilities">
+        <div className="section-label"><span>02</span> / CAPABILITIES</div>
+        <div className="section-heading">
+          <h2>Del desafío<br /><em>a la implementación.</em></h2>
+          <p>Un enfoque práctico para construir, integrar y poner en marcha soluciones digitales.</p>
+        </div>
+        <div className="capability-list" id="approach-services">
+          {capabilities.map((item) => (
+            <article className="capability" key={item.number}>
+              <span className="capability-number">{item.number}</span>
+              <h3>{item.title}</h3>
+              <p>{item.detail}</p>
+              <span className="capability-plus" aria-hidden="true">↗</span>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="principles-section section" id="principles">
         <div className="shell">
-          <div className="section-label"><span>02</span> / EXPERIENCIA</div>
-          <div className="section-heading">
-            <h2>Mi recorrido<br /><em>profesional.</em></h2>
-            <p>De los primeros proyectos web a sistemas empresariales y productos digitales.</p>
-          </div>
-          <div className="experience-list">
-            {experience.map((item) => (
-              <article className="experience-card" key={item.company + item.period}>
-                <div className="experience-period">{item.period}</div>
-                <div className="experience-main">
-                  <p className="company">{item.company}</p>
-                  <h3>{item.role}</h3>
-                  <p className="experience-description">{item.description}</p>
-                  <div className="tags">{item.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
-                </div>
-                <span className="experience-arrow" aria-hidden="true">↗</span>
+          <div className="section-label"><span>03</span> / PRINCIPIOS DE TRABAJO</div>
+          <h2 className="principles-title">Tecnología útil.<br /><em>Impacto en el mundo real.</em></h2>
+          <div className="principles-grid">
+            {principles.map(([number, title, detail]) => (
+              <article key={number}>
+                <span>{number}</span>
+                <h3>{title}</h3>
+                <p>{detail}</p>
               </article>
             ))}
           </div>
@@ -148,17 +140,18 @@ export default function Home() {
       </section>
 
       <footer className="footer shell" id="contact">
-        <div className="section-label"><span>03</span> / CONTACTO</div>
-        <h2>¿Hablamos?</h2>
-        <p>Abierto a conversaciones sobre desarrollo de software, producto y tecnología.</p>
+        <div className="section-label"><span>04</span> / CONTACTO</div>
+        <h2>¿Tenés un desafío<br /><em>para resolver?</em></h2>
+        <p>Conversemos sobre ingeniería, IA, automatización, integración y producto.</p>
         <a className="footer-link" href="mailto:diesaldano@gmail.com">DIESALDANO@GMAIL.COM ↗</a>
         <div className="footer-social">
-          <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer">GITHUB PERSONAL ↗</a>
-          <a href="https://ar.linkedin.com/in/diesaldano/en" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+          <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+          <a href="https://www.linkedin.com/in/diesaldano/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+          <Link href="/perfil">ABOUT / EXPERIENCE ↗</Link>
         </div>
         <div className="footer-bottom">
           <span>© 2026 DIEGO SALDAÑO</span>
-          <span>DESARROLLO DE SOFTWARE DESDE 2015</span>
+          <span>FORWARD DEPLOYED ENGINEERING · AI · SOFTWARE ENGINEERING</span>
           <a href="#top">VOLVER ARRIBA ↑</a>
         </div>
       </footer>

@@ -1,24 +1,97 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const siteUrl = "https://diesaldano-portfolio.vercel.app";
+
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Diego Saldaño",
+  alternateName: "Diego Saldano",
+  url: siteUrl,
+  image: `${siteUrl}/opengraph-image`,
+  email: "mailto:diesaldano@gmail.com",
+  jobTitle: "Senior Software Developer",
+  description:
+    "Software engineer enfocado en Forward Deployed Engineering, inteligencia artificial, integración de sistemas y desarrollo de producto. Experiencia en tecnología desde 2015.",
+  sameAs: [
+    "https://www.linkedin.com/in/diesaldano/",
+    "https://github.com/Diesaldano"
+  ],
+  knowsAbout: [
+    "Forward Deployed Engineering",
+    "Software Engineering",
+    "Artificial Intelligence",
+    "AI Solutions Engineering",
+    "Business Automation",
+    "Systems Integration",
+    "Product Engineering"
+  ]
+};
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://diesaldano.com.ar"),
+  metadataBase: new URL(siteUrl),
   title: {
-    default: "Diego Saldaño — Software Engineer · AI · Product",
-    template: "%s — Diego Saldaño"
+    default: "Diego Saldaño | Forward Deployed Engineering · AI · Software",
+    template: "%s | Diego Saldaño"
   },
   description:
-    "Portfolio profesional de Diego Saldaño. Ingeniería de software, sistemas empresariales, automatización e inteligencia artificial.",
-  openGraph: {
-    title: "Diego Saldaño — Engineering · AI · Product",
-    description:
-      "Construyo e integro soluciones de software para problemas reales.",
-    url: "https://diesaldano.com.ar",
-    siteName: "Diego Saldaño",
-    locale: "es_AR",
-    type: "website"
+    "Diego Saldaño: Forward Deployed Engineering, ingeniería de software e inteligencia artificial. Diseño, integro e implemento soluciones tecnológicas para problemas reales de negocio.",
+  applicationName: "Diego Saldaño — Portfolio",
+  authors: [{ name: "Diego Saldaño", url: siteUrl }],
+  creator: "Diego Saldaño",
+  publisher: "Diego Saldaño",
+  keywords: [
+    "Diego Saldaño",
+    "Diego Saldano",
+    "Forward Deployed Engineering",
+    "FDE",
+    "Software Engineering",
+    "Software Developer Argentina",
+    "AI Engineering",
+    "Inteligencia artificial",
+    "Automatización de procesos",
+    "Integración de sistemas",
+    "Product Engineering"
+  ],
+  alternates: {
+    canonical: "/"
   },
-  robots: { index: true, follow: true }
+  openGraph: {
+    type: "website",
+    locale: "es_AR",
+    url: "/",
+    siteName: "Diego Saldaño",
+    title: "Diego Saldaño | Forward Deployed Engineering · AI · Software",
+    description:
+      "Ingeniería de software e IA aplicadas a problemas reales. Del entendimiento del negocio a la implementación en producción.",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Diego Saldaño — Forward Deployed Engineering, AI y Software Engineering"
+      }
+    ]
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Diego Saldaño | Forward Deployed Engineering · AI · Software",
+    description:
+      "Ingeniería de software e IA aplicadas a problemas reales. Del entendimiento del negocio a la implementación.",
+    images: ["/opengraph-image"]
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  }
 };
 
 export default function RootLayout({
@@ -26,7 +99,13 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="es">
-      <body>{children}</body>
+      <body>
+        {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+        />
+      </body>
     </html>
   );
 }
