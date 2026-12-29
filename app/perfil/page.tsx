@@ -131,7 +131,7 @@ export default function Profile() {
               <a href="#work" aria-label="Ver experiencia"><SocialIcon name="arrow" /><span>Trayectoria</span></a>
             </div>
           </div>
-          <aside className="profile-portrait" aria-label="Retrato de Diego Saldaño">
+          <aside className="profile-portrait" aria-label="Monograma de marca personal">
             <div className="portrait-monogram">DS</div>
             <span>ARGENTINA</span>
           </aside>
