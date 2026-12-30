@@ -147,8 +147,8 @@ export default function Profile() {
         <div className="intro-content">
           <h2>Una carrera construida<br />resolviendo problemas.</h2>
           <p>
-            Mi recorrido pasa por tecnología, telecomunicaciones, logística,
-            healthcare y servicios financieros. Trabajé tanto en desarrollo de
+            Mi recorrido pasa por comercio tecnológico, medios de pago, healthcare,
+            logística portuaria y servicios financieros. Trabajé tanto en desarrollo de
             producto como en aplicaciones empresariales, integraciones y
             modernización de sistemas. Me gusta entender cómo funciona cada
             negocio y traducir esa complejidad en software claro, mantenible y útil.
