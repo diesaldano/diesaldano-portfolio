@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     url: `${siteUrl}/perfil`,
     title: "Diego Saldaño | Perfil profesional y experiencia",
     description:
-      "Trayectoria profesional desde 2015 en desarrollo de software, tecnología empresarial, logística, healthcare y servicios financieros.",
+      "Trayectoria profesional desde 2015 en comercio tecnológico, medios de pago, healthcare, logística portuaria y servicios financieros.",
     siteName: "Diego Saldaño",
     locale: "es_AR",
     images: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Diego Saldaño | Perfil profesional",
     description:
-      "Más de 10 años en tecnología: desarrollo de software, sistemas empresariales e integración.",
+      "Más de 11 años en tecnología: desarrollo de software, sistemas empresariales, integración y producto.",
     images: ["/opengraph-image"]
   }
 };
