@@ -100,7 +100,7 @@ export default function Home() {
           <div className="profile-links">
             <Link href="/perfil">Conocer mi experiencia ↗</Link>
             <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/diesaldano/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://www.linkedin.com/in/diesaldano" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           </div>
         </div>
       </section>
@@ -146,7 +146,7 @@ export default function Home() {
         <a className="footer-link" href="mailto:diesaldano@gmail.com">DIESALDANO@GMAIL.COM ↗</a>
         <div className="footer-social">
           <a href="https://github.com/Diesaldano" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
-          <a href="https://www.linkedin.com/in/diesaldano/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+          <a href="https://www.linkedin.com/in/diesaldano" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
           <Link href="/perfil">ABOUT / EXPERIENCE ↗</Link>
         </div>
         <div className="footer-bottom">
